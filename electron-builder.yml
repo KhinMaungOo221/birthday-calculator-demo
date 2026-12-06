@@ -1,0 +1,13 @@
+appId: local.birthday.counter
+productName: Birthday Counter
+directories:
+  buildResources: build
+  output: release
+files:
+  - out/**
+  - package.json
+mac:
+  category: public.app-category.lifestyle
+  target:
+    - dmg
+  identity: null
